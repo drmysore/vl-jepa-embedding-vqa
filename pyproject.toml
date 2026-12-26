@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vl-jepa-embedding-vqa"
+version = "0.1.0"
+description = "VL-JEPA: Joint-Embedding Predictive Architecture for Vision-Language Reasoning and Selective Decoding"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "drmysore" }]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "numpy>=1.24",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/drmysore/vl-jepa-embedding-vqa"
+Repository = "https://github.com/drmysore/vl-jepa-embedding-vqa"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
